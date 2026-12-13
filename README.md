@@ -1,4 +1,4 @@
-<h1>Hi, I'm Somone, a <a href="https://linkedin.com/in/somone-letman">Cloud & DevOps Professional</a>☺️</h1>
+<h1>Hi, I'm Somone, a <a href="https://linkedin.com/in/somone-letman">Cloud & DevOps Professional</a>😁</h1>
 
 I build cloud infrastructure on **AWS** with **Terraform**, **Kubernetes** and **CI/CD** pipelines. I come from IT asset management and security, so I care about infrastructure that's repeatable, monitored and locked down by default.
 
